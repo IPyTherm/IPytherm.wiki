@@ -9,6 +9,15 @@ La primera parte de IPyTherm corresponde al cálculo del volumen de un sistema u
 - PC-SAFT
 
 
+    import numpy as np
 
 ## Peng-Robinson
+
+
+
+
+
+
+
+
 
