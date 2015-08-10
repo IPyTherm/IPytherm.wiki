@@ -4,3 +4,5 @@ La primera parte de IPyTherm corresponde al cálculo del volumen de un sistema u
 # Equations of State
 
 
+## Peng-Robinson
+
