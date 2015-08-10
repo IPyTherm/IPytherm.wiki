@@ -7,9 +7,12 @@ La primera parte de IPyTherm corresponde al cálculo del volumen de un sistema u
 - PR
 - RKPR
 - PC-SAFT
+
 ![](http://3.bp.blogspot.com/-OEGO-SdvSpI/UTQUMpxSW6I/AAAAAAAAAdI/hKrh2NmbQD8/s1600/Logo+Python2.png)
 
-    import numpy as np
+`import numpy as np`
+
+import numpy as np
 
 ## Peng-Robinson
 
